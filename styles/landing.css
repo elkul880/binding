@@ -1,7 +1,6 @@
 :root {
 	--titlesize-s: 1.7rem;
-	--titlesize-m: 4rem;
-	--titlesize-l: calc(var(--titlesize-m)*1.2);
+	--titlesize-m: 3rem;
 	--bodysize-s: 1.3rem;
 	--spacing: 5rem;
 	--spacing-s: 3rem;
@@ -16,8 +15,9 @@
 
 
 h1 {
-	font-family: var(--mainfont);
+	font-family: var(--cursivefont);
 	font-size: var(--titlesize-s);
+	color: var(--blue);
 	padding-block-start: var(--spacing-s);
 	padding-inline-start: var(--spacing-s);
 }
@@ -33,9 +33,23 @@ img {
 
 nav {
 	display: flex;
+	font-family: var(--mainfont);
+	gap: var(--spacing-s);
+	justify-content: center;
+	text-transform: uppercase;
+	color: white;
+	background-color: var(--blue);
 }
 
+p {
+	padding-block-start: var(--spacing-s);
+	line-height: 2rem;
+	font-family: var(--mainfont);
+	font-size: var(--bodysize-s);
+	background-color: var(--offwhite);
+	padding: var(--spacing-s);
 
+}
 
 
 @media (width > 700px){
@@ -44,7 +58,12 @@ nav {
 	}
 
 	img {
-		inline-size: 70%;
-		max-width: 1000px;
+		inline-size: 50%;
+		padding-inline-start: calc(var(--spacing-s)*2);
+	}
+
+	p {
+		padding-inline-start: calc(var(--spacing-s)*6);
+		padding-inline-end: calc(var(--spacing-s)*6);
 	}
 }
