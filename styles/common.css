@@ -1,9 +1,12 @@
 :root {
 	--titlesize-s: 1.7rem;
-	--titlesize-m: 5rem;
+	--titlesize-m: 7rem;
+	--titlesize-l: calc(var(--titlesize-m)*1.2);
 	--bodysize-s: 1.3rem;
 	--spacing: 5rem;
 	--spacing-s: 3rem;
+	--height: 4.2rem;
+	--height-l: calc(var(--height)*0.6)
 	--navy: #101010;
     --blue: #154bff;
     --offwhite: #fafaf7;
@@ -35,7 +38,7 @@ h2 {
 	display: flex;
 	justify-content: center;
 	text-align: center;
-	line-height: 4rem;
+	line-height: 4.2rem;
 	padding-block-end: var(--spacing);
 }
 
@@ -93,3 +96,10 @@ p {
 }
 
 
+@media (width > 700px){
+	h2 {
+		font-size: var(--titlesize-l);
+		padding-inline-start: var(--spacing);
+		padding-inline-end: var(--spacing);
+	}
+}

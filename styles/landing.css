@@ -1,0 +1,50 @@
+:root {
+	--titlesize-s: 1.7rem;
+	--titlesize-m: 4rem;
+	--titlesize-l: calc(var(--titlesize-m)*1.2);
+	--bodysize-s: 1.3rem;
+	--spacing: 5rem;
+	--spacing-s: 3rem;
+	--navy: #101010;
+    --blue: #154bff;
+    --offwhite: #fafaf7;
+    --white: #eeefe8;
+	--titlefont: "Permanent Marker";
+	--mainfont: "Naroor";
+	--cursivefont: "Rock Salt";
+}
+
+
+h1 {
+	font-family: var(--mainfont);
+	font-size: var(--titlesize-s);
+	padding-block-start: var(--spacing-s);
+	padding-inline-start: var(--spacing-s);
+}
+
+
+img {
+	display: block;
+	inline-size: 90%;
+	justify-content: center;
+	padding-inline-start: var(--spacing-s);
+	padding-block-end: var(--spacing-s);
+}
+
+nav {
+	display: flex;
+}
+
+
+
+
+@media (width > 700px){
+	h1 {
+		font-size: var(--titlesize-m);
+	}
+
+	img {
+		inline-size: 70%;
+		max-width: 1000px;
+	}
+}
