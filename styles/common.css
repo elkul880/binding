@@ -1,18 +1,26 @@
 :root {
+	--bodysize-s: 1.1rem;
 	--titlesize-s: 1.7rem;
-	--titlesize-m: 7rem;
-	--titlesize-l: calc(var(--titlesize-m)*1.2);
-	--bodysize-s: 1.3rem;
-	--spacing: 5rem;
-	--spacing-s: 3rem;
+	--titlesize-m: calc(var(--titlesize-s)*2);
+	--titlesize-l: calc(var(--titlesize-s)*3.5);
+	--titlesize-xl: calc(var(--titlesize-s)*5.5);
+
+	--spacing-s: 1rem;
+	--spacing-m: calc(var(--spacing-s)*2);
+	--spacing: calc(var(--spacing-s)*5);
 	--height: 4.2rem;
 	--height-l: calc(var(--height)*0.6)
+
+
 	--navy: #101010;
     --blue: #154bff;
     --offwhite: #fafaf7;
     --white: #eeefe8;
-	--titlefont: "Permanent Marker";
-	--mainfont: "Naroor";
+
+	--titlefont1: "Permanent Marker";
+	--titlefont2: "Lacquer";
+	--titlefont3: "East Sea Dokdo";
+	--mainfont: "Literata";
 	--cursivefont: "Rock Salt";
 }
 
@@ -23,7 +31,7 @@ body {
 }
 
 main {
-	padding: var(--spacing-s);
+	padding: var(--spacing-m);
 }
 
 header {
@@ -43,8 +51,8 @@ nav {
 }
 
 h2 {
-	font-size: var(--titlesize-m);
-	font-family:var(--titlefont);
+	font-size: var(--titlesize-xl);
+	font-family:var(--titlefont1);
 	display: flex;
 	justify-content: center;
 	text-align: center;
@@ -65,26 +73,28 @@ h4{
 	padding-block-start: var(--spacing);
 }
 
-h4, h1 {
+h4, h5 {
 	font-family: var(--cursivefont);
 	color: var(--blue);
 	font-size: 1rem;
 }
 
-h1 {
+h5 {
     border: 2px solid var(--blue);
     padding: 0.5rem 1rem;
     display: inline-block;
 	border-radius: 100px;
-	margin-block-end: var(--spacing-s);
+	margin-block-end: var(--spacing-m);
 }
 
 p {
-	padding-block-start: var(--spacing);
-	line-height: 2rem;
+	padding-block-start: var(--spacing-s);
+	line-height: var(--spacing-m);
 	font-family: var(--mainfont);
+	font-size: var(--bodysize-s);
+	background-color: var(--offwhite);
+	padding: var(--spacing-s);
 }
-
 
 .quote1, .quote2, .handwritten {
     padding: 0;
@@ -102,13 +112,13 @@ p {
 .handwritten {
     font-family: var(--cursivefont);
     color: var(--blue);
-	margin: var(--spacing-s);
+	margin: var(--spacing-m);
 }
 
 
 @media (width > 700px){
 	h2 {
-		font-size: var(--titlesize-l);
+		font-size: var(--titlesize-m);
 		padding-inline-start: var(--spacing);
 		padding-inline-end: var(--spacing);
 	}
