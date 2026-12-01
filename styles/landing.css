@@ -8,6 +8,13 @@ hgroup {
 	background: var(--blue);
 }
 
+/* p {
+	background: linear-gradient(transparent 95%, #dfe4f3 95%);
+  	background-size: 100% 1.5rem;
+  	line-height: 2rem;
+	z-index: 0;
+} */
+
 
 h5 {
     border: 1.5px solid var(--blue);
@@ -41,7 +48,7 @@ img {
 }
 
 
-section {
+#section1, #section2, #section3 {
 	background-color: var(--offwhite);
 	border: 10px solid white;
 	border-block-end: 40px solid white;
@@ -70,6 +77,11 @@ section {
 	font-size: clamp(3.5rem, 19vw, 10rem);
 	line-height: 0.9;
 	letter-spacing: 0.02em;
+}
+
+.handwritten {
+	font-size: var(--titlesize-s);
+	padding-block-start: var(--spacing-m);
 }
 
 

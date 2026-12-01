@@ -42,8 +42,7 @@ main {
 
 header {
     text-align: center;
-    padding: 4rem 2.5rem 6rem;
-    border-bottom: 1px solid var(--navy);
+    padding: var(--spacing-m);
 }
 
 nav {
@@ -51,7 +50,7 @@ nav {
 	z-index: 10;
 	display: flex;
 	font-family: var(--mainfont);
-	gap: var(--spacing-s);
+	/* gap: var(--spacing-s); */
 	padding: 0.6rem var(--spacing-s);
 	justify-content: center;
 	text-transform: uppercase;
@@ -128,6 +127,11 @@ p {
     font-family: var(--cursivefont);
     color: var(--blue);
 	margin: var(--spacing-m);
+}
+
+.folder {
+	background-color: grey;
+	
 }
 
 
