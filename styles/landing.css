@@ -66,6 +66,12 @@ section {
 	transform: rotate(-2deg);
 }
 
+#landingtitle {
+	font-size: clamp(3.5rem, 19vw, 10rem);
+	line-height: 0.9;
+	letter-spacing: 0.02em;
+}
+
 
 @media (width > 700px){
 	#landingtitle {

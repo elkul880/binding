@@ -9,19 +9,25 @@
 	--spacing-m: calc(var(--spacing-s)*2);
 	--spacing: calc(var(--spacing-s)*5);
 	--height: 4.2rem;
-	--height-l: calc(var(--height)*0.6)
+	--height-l: calc(var(--height)*0.6);
 
 
 	--navy: #101010;
     --blue: #154bff;
     --offwhite: #fafaf7;
     --white: #eeefe8;
+	--highlight: #ffe45c;
+	--rule: #dfe4f3;
 
 	--titlefont1: "Permanent Marker";
 	--titlefont2: "Lacquer";
 	--titlefont3: "East Sea Dokdo";
 	--mainfont: "Literata";
 	--cursivefont: "Rock Salt";
+
+	--sketch: 255px 15px 225px 15px / 15px 225px 15px 255px;
+	--nav-h: 3.25rem;
+	--line: 2rem;
 }
 
 body {
@@ -41,13 +47,21 @@ header {
 }
 
 nav {
+	position: sticky;
+	z-index: 10;
 	display: flex;
 	font-family: var(--mainfont);
 	gap: var(--spacing-s);
+	padding: 0.6rem var(--spacing-s);
 	justify-content: center;
 	text-transform: uppercase;
-	color: white;
-	background-color: var(--blue);
+	color: var(--blue);
+}
+
+nav a {
+	padding: 0.2rem 0.9rem;
+	border: 1.5px solid var(--blue);
+	border-radius: var(--sketch);
 }
 
 h2 {
@@ -94,6 +108,7 @@ p {
 	font-size: var(--bodysize-s);
 	background-color: var(--offwhite);
 	padding: var(--spacing-s);
+
 }
 
 .quote1, .quote2, .handwritten {
