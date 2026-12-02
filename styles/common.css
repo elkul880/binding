@@ -1,5 +1,6 @@
 :root {
 	--bodysize-s: 1.1rem;
+	--bodysize-m: calc(var(--bodysize-s)*1.4);
 	--titlesize-s: 1.7rem;
 	--titlesize-m: calc(var(--titlesize-s)*2);
 	--titlesize-l: calc(var(--titlesize-s)*3.5);
@@ -40,7 +41,7 @@ main {
 
 header {
     text-align: center;
-    padding: var(--spacing-m);
+    /* padding: var(--spacing-m); */
 }
 
 
@@ -57,7 +58,7 @@ nav {
 	background-color: var(--offwhite);
 }
 
-nav a {
+nav a, .article {
 	padding: 0.2rem 0.9rem;
 	border: 1.5px solid var(--blue);
 	border-radius: var(--sketch);
@@ -69,7 +70,7 @@ h2 {
 	display: flex;
 	justify-content: center;
 	text-align: center;
-	line-height: 4.2rem;
+	line-height: var(--height);
 	padding-block-end: var(--spacing);
 }
 
@@ -111,27 +112,42 @@ p {
 	margin-block-end: var(--spacing-m);
 }
 
+.quote1, .quote2 {
+	font-size: var(--bodysize-m);
+}
 
 .quote1 {
     margin-block-start: 5rem;
+	margin-block-end: 5rem;
+	margin-inline-start: 5rem;
 }
 
 .quote2 {
-	margin-block-end: 5rem;
-}
-
-.handwritten {
-    font-family: var(--cursivefont);
+ 	font-family: var(--cursivefont);
     color: var(--blue);
-	margin: var(--spacing-m);
 }
 
+.quote3 {
+	font-family: var(--cursivefont);
+    color: var(--blue);
+	font-size: var(--bodysize-m);
+	text-decoration: underline;
+}
+
+.selected {
+	background-color: var(--highlight);
+}
 
 mark {
 	background-color: var(--highlight);
-	padding: 0.1em 0;
-	border-radius: 3px;
-  }
+}
+
+em {
+	padding: 0.2rem 0.9rem;
+	border: 1.5px solid var(--blue);
+	border-radius: var(--sketch);
+}
+
 
 @media (width > 700px){
 	h2 {

@@ -6,8 +6,28 @@ hgroup {
 	color: var(--white);
 	text-transform: uppercase;
 	background: var(--blue);
-	
+
+	p {
+		background: transparent;
+		margin: 0;
+		font-size: calc(var(--bodysize-s)/1.5);
+	}
+
 }
+
+.hero-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+	margin-inline-start: 1rem;
+	margin-inline-end: 1rem;
+}
+
+.hero-caption {
+    margin-block-start: 3rem;
+}
+
+
 
 /* p {
 	background: linear-gradient(transparent 95%, #dfe4f3 95%);
@@ -25,26 +45,24 @@ h5 {
 
 
 #gif {
-	padding-block-start: 17rem;
+	padding-block-start: 5rem;
 }
 
 
-h4 {
-	font-size: var(--titlesize-m);
+.title2 {
 	color: black;
+	font-size: var(--titlesize-m);
 	transform: rotate(-7deg);
 	margin-block-start: -9rem;
 	text-align: center;
 	padding-block-start: none;
+	font-family: var(--cursivefont);
+	padding-block-start: var(--spacing);
 }
 
 
 img {
-	display: block;
 	inline-size: 90%;
-	justify-content: center;
-	padding-inline-start: var(--spacing-s);
-	padding-block-end: var(--spacing-s);
 }
 
 
@@ -62,7 +80,7 @@ img {
 	font-family: var(--titlefont1);
 	transform: rotate(-3deg);
 
-	h3 {
+	h2 {
 		font-family: var(--titlefont1);
 	}
 }
@@ -71,7 +89,7 @@ img {
 	font-family: var(--titlefont2);
 	transform: rotate(2deg);
 
-	h3 {
+	h2 {
 		font-family: var(--titlefont2);
 	}
 }
@@ -80,15 +98,18 @@ img {
 	font-family: var(--titlefont3);
 	transform: rotate(-2deg);
 
-	h3 {
+	h2 {
 		font-family: var(--titlefont3);
 	}
 }
 
+h2 {
+	font-size: var(--titlesize-m);
+}
+
 #landingtitle {
-	font-size: var(--titlesize-l);
+	font-size: clamp(var(--titlesize-s), 19vw, var(--titlesize-xl));
 	line-height: 0.9;
-	letter-spacing: 0.02em;
 }
 
 .handwritten {
@@ -101,10 +122,6 @@ img {
 @media (width > 700px){
 
 
-	img {
-		inline-size: 50%;
-		padding-inline-start: calc(var(--spacing-s)*2);
-	}
 
 	p {
 		padding-inline-start: calc(var(--spacing-s)*6);
