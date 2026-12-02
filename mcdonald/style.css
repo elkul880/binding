@@ -1,7 +1,6 @@
-:root {
-	--titlefont: "East Sea Dokdo";
-}
 
-h2 {
+
+h2{
+	font-family: var(--titlefont3);
 	text-transform: uppercase;
 }

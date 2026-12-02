@@ -16,7 +16,7 @@
     --blue: #154bff;
     --offwhite: #fafaf7;
     --white: #eeefe8;
-	--highlight: #ffe45c;
+	--highlight: #ffef5b;
 	--rule: #dfe4f3;
 
 	--titlefont1: "Permanent Marker";
@@ -26,8 +26,6 @@
 	--cursivefont: "Rock Salt";
 
 	--sketch: 255px 15px 225px 15px / 15px 225px 15px 255px;
-	--nav-h: 3.25rem;
-	--line: 2rem;
 }
 
 body {
@@ -37,7 +35,7 @@ body {
 }
 
 main {
-	padding: var(--spacing-m);
+	padding: var(--spacing-s);
 }
 
 header {
@@ -45,16 +43,18 @@ header {
     padding: var(--spacing-m);
 }
 
+
 nav {
 	position: sticky;
+	top: 0;
 	z-index: 10;
 	display: flex;
 	font-family: var(--mainfont);
-	/* gap: var(--spacing-s); */
 	padding: 0.6rem var(--spacing-s);
 	justify-content: center;
 	text-transform: uppercase;
 	color: var(--blue);
+	background-color: var(--offwhite);
 }
 
 nav a {
@@ -64,7 +64,7 @@ nav a {
 }
 
 h2 {
-	font-size: var(--titlesize-xl);
+	font-size: var(--titlesize-l);
 	font-family:var(--titlefont1);
 	display: flex;
 	justify-content: center;
@@ -106,21 +106,18 @@ p {
 	font-family: var(--mainfont);
 	font-size: var(--bodysize-s);
 	background-color: var(--offwhite);
-	padding: var(--spacing-s);
-
+	text-wrap: pretty;
+	/* padding: var(--spacing-s); */
+	margin-block-end: var(--spacing-m);
 }
 
-.quote1, .quote2, .handwritten {
-    padding: 0;
-    margin: 0;
-}
 
 .quote1 {
-    margin-top: 5rem;
+    margin-block-start: 5rem;
 }
 
-.quote1, .quote2 {
-	text-transform: uppercase;
+.quote2 {
+	margin-block-end: 5rem;
 }
 
 .handwritten {
@@ -129,11 +126,12 @@ p {
 	margin: var(--spacing-m);
 }
 
-.folder {
-	background-color: grey;
-	
-}
 
+mark {
+	background-color: var(--highlight);
+	padding: 0.1em 0;
+	border-radius: 3px;
+  }
 
 @media (width > 700px){
 	h2 {

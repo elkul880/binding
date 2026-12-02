@@ -6,6 +6,7 @@ hgroup {
 	color: var(--white);
 	text-transform: uppercase;
 	background: var(--blue);
+	
 }
 
 /* p {
@@ -21,7 +22,6 @@ h5 {
 	margin-block-end: var(--spacing-s);
 	font-size: 0.7rem;
 }
-
 
 
 #gif {
@@ -61,34 +61,45 @@ img {
 #section1{
 	font-family: var(--titlefont1);
 	transform: rotate(-3deg);
+
+	h3 {
+		font-family: var(--titlefont1);
+	}
 }
 
 #section2 {
 	font-family: var(--titlefont2);
 	transform: rotate(2deg);
+
+	h3 {
+		font-family: var(--titlefont2);
+	}
 }
 
 #section3 {
 	font-family: var(--titlefont3);
 	transform: rotate(-2deg);
+
+	h3 {
+		font-family: var(--titlefont3);
+	}
 }
 
 #landingtitle {
-	font-size: clamp(3.5rem, 19vw, 10rem);
+	font-size: var(--titlesize-l);
 	line-height: 0.9;
 	letter-spacing: 0.02em;
 }
 
 .handwritten {
 	font-size: var(--titlesize-s);
-	padding-block-start: var(--spacing-m);
+	padding-block-start: var(--spacing);
+	margin: 0rem;
 }
 
 
 @media (width > 700px){
-	#landingtitle {
-		font-size: var(--titlesize-m);
-	}
+
 
 	img {
 		inline-size: 50%;

@@ -1,7 +1,6 @@
-:root {
-	--titlefont: "Lacquer";
-}
+
 
 h2 {
+	font-family: var(--titlefont2);
 	text-transform: uppercase;
 }
