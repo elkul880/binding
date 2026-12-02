@@ -151,8 +151,7 @@ em {
 
 @media (width > 700px){
 	h2 {
-		font-size: var(--titlesize-m);
-		padding-inline-start: var(--spacing);
-		padding-inline-end: var(--spacing);
+		font-size: var(--titlesize-xl);
+		
 	}
 }
