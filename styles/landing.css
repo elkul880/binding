@@ -75,6 +75,7 @@ h5 {
 	margin: var(--spacing-m);
 	padding: var(--spacing-m);
 	text-align: center;
+	/* max-inline-size: var(--spacing-l); */
  }
 
 #section1{
@@ -136,10 +137,11 @@ h2 {
 	margin: 0rem;
 }
 
+img {
+	inline-size: clamp(250px, 700px - 40vw, 450px);
+}
 
 @media (width > 700px){
-
-
 
 	p {
 		padding-inline-start: calc(var(--spacing-s)*6);

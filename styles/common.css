@@ -123,9 +123,9 @@ p {
 }
 
 .quote1 {
-    margin-block-start: 5rem;
-	margin-block-end: 5rem;
-	margin-inline-start: 5rem;
+    margin-block-start: var(--spacing);
+	margin-block-end: var(--spacing);
+	margin-inline-start: var(--spacing);
 }
 
 .quote2 {
