@@ -29,6 +29,8 @@
 	--sketch: 255px 15px 225px 15px / 15px 225px 15px 255px;
 	--outline: 35px 65px 40px 60px / 65px 35px 60px 40px;
 
+	/* because i thought it was important for my design, i wanted to experiment with more border styling, so i asked chat gpt to help generate the numbers and logic needed for creating this effect: https://chatgpt.com/share/6b11a1d1-ff54-83ea-8095-f497e39857bb */
+
 }
 
 
@@ -132,37 +134,13 @@ p {
 	}
 }
 
-.quote1, .quote2 {
-	font-size: var(--bodysize-m);
-}
-
-.quote1 {
-    margin-block-start: var(--spacing);
-	margin-block-end: var(--spacing);
-	/* margin-inline-start: var(--spacing); */
-}
-
-.quote2 {
- 	font-family: var(--cursivefont);
-    color: var(--blue);
-}
-
-.quote3 {
-	font-family: var(--cursivefont);
-    color: var(--blue);
-	font-size: var(--bodysize-m);
-	text-decoration: underline;
-	text-decoration-color: var(--rule);
-}
-
-.selected {
-	background-color: var(--highlight);
-}
-
+/* inline styling - highlight */
 mark {
 	background-color: var(--highlight);
 	border-radius: var(--outline);
 }
+
+/* inline styling - outline circle */
 
 em {
 	padding: 0.2rem 0.9rem;
@@ -177,22 +155,7 @@ footer {
 	}
 }
 
-.tape-article {
-	max-block-size: clamp(var(--spacing-m), 20vw, var(--spacing));
-	display: block;
-    margin-inline: auto;
-	transform: rotate(-5deg);
-	margin-block-start: var(--spacing);
-	margin-block-end: var(--spacing);
-}
-
-.tape-article:nth-child(even of .tape-article) {
-    transform: rotate(5deg);
-}
-
-
-
- .note {
+.note {
 	background-color: var(--offwhite);
 	border: 10px solid white;
 	border-block-end: 30px solid white;
@@ -208,4 +171,48 @@ footer {
 	}
  }
 
+.quote1, .quote2 {
+	font-size: var(--bodysize-m);
+}
+
+
+/* enlarge quote normal typeface */
+.quote1 {
+    margin-block-start: var(--spacing);
+	margin-block-end: var(--spacing);
+}
+
+/* enlarge quote handwritten typeface */
+.quote2 {
+ 	font-family: var(--cursivefont);
+    color: var(--blue);
+}
+
+/* underline handwritten */
+.quote3 {
+	font-family: var(--cursivefont);
+    color: var(--blue);
+	font-size: var(--bodysize-m);
+	text-decoration: underline;
+	text-decoration-color: var(--rule);
+}
+
+/* hover state */
+.selected {
+	background-color: var(--highlight);
+}
+
+.tape-article {
+	max-block-size: clamp(var(--spacing-m), 20vw, var(--spacing));
+	display: block;
+    margin-inline: auto;
+	transform: rotate(-5deg);
+	margin-block-start: var(--spacing);
+	margin-block-end: var(--spacing);
+}
+
+/* make every other tape rotate the opposite way */
+.tape-article:nth-child(even of .tape-article) {
+    transform: rotate(5deg);
+}
 
