@@ -32,7 +32,8 @@ h5 {
 }
 
 img {
-	inline-size: clamp(250px, 700px - 40vw, 450px);
+	inline-size: clamp(15rem, 43rem - 40vw, 28rem);
+	/* the subtraction allows for the size to get smaller as the browser gets wider: https://chatgpt.com/share/6b11b9a4-110c-83e9-b302-ad88010f4f14 */
 }
 
 .hero-top {

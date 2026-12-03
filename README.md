@@ -1,12 +1,47 @@
-<!--
-This file provides context/instruction for your repository! They are written in Markdown (.md), for simple formatting:
-https://www.markdownguide.org/cheat-sheet/
--->
 
-# Project 3: *Binding*
 
-Demo/template for our [third projects](https://typography-interaction-2627.github.io/project/3/).
+# Brand Identity
 
-> **Students will now create a “book,” assembling a collection of texts from their previous work into a cohesive whole—responding via their curation/selections, in writing, and with their design itself.**
->
-> The goal of this project is to apply the skills you have now developed across *multiple* web pages—creating your first *website*. This “book” will include a homepage (its cover), navigation (table of contents), individual pages for each text (chapters), and your introduction (a colophon). It will house your texts and allow a reader to move between them all. The final website will be responsive for screen ~~and print~~ layouts across all its pages.
+*Exploring the evolution of brand identity.*
+
+[View my website](https://elkul880.github.io/binding/)
+
+---
+
+## About
+
+Brand Identity is a digital reader that explores
+the evolution of branding and visual identity
+through three different readings.
+
+## Table of Contents
+
+1. [Post-Identity Design: Brands, Politics, and Technological Instability](post-identity/)
+2. [Brand New Worlds: Corporate Makeovers and Dead Logos](brand-new/)
+3. [Ronald McDonald Ollie Dos & Dont's:What Mascots Can Teach Us About Branding](mcdonald/)
+
+## Design Concept
+
+The visual concept is inspired by a designer's
+sketchbook and the process of brainstorming,
+experimenting, and developing ideas.
+
+I used handwritten typography, tape graphics,
+and layered compositions to reflect this process.
+Each reading has its own typographic identity
+while keeping a consistent visual system
+throughout the website.
+
+## Development
+
+This website was created using `HTML` and `CSS`.
+
+## Course
+
+**Typography & Interaction**
+
+Project 3 — Binding
+
+2026–2027
+
+---
