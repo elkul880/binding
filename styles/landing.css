@@ -65,7 +65,7 @@ h5 {
 
 
 
-#section1, #section2, #section3, #colophon {
+#section1, #section2, #section3 {
 	background-color: var(--offwhite);
 	border: 10px solid white;
 	border-block-end: 30px solid white;
@@ -74,12 +74,6 @@ h5 {
 	padding: var(--spacing-m);
 	text-align: center;
 	/* max-inline-size: var(--spacing-l); */
- }
-
- #colophon {
-	p{
-		text-align: left;
-	}
  }
 
 
@@ -140,6 +134,7 @@ h2 {
 #landingtitle {
 	font-size: clamp(var(--titlesize-s), 18vw, var(--titlesize-xl));
 	line-height: 0.9;
+	color: var(--highlight);
 }
 
 .handwritten {

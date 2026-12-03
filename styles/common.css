@@ -124,6 +124,12 @@ p {
 	margin-block-end: var(--spacing-m);
 	max-inline-size: 70rem;
 	margin-inline: auto;
+
+	a {
+		text-decoration: underline;
+		text-decoration-color: var(--highlight);
+		text-decoration-thickness: 0.3rem;
+	}
 }
 
 .quote1, .quote2 {
@@ -183,5 +189,21 @@ footer {
 .tape-article:nth-child(even of .tape-article) {
     transform: rotate(5deg);
 }
+
+
+
+ .note {
+	background-color: var(--offwhite);
+	border: 10px solid white;
+	border-block-end: 30px solid white;
+	box-shadow: 0 8px 12px rgba(0, 0, 0, 0.25);
+	margin: var(--spacing-m);
+	padding: var(--spacing-m);
+	/* max-inline-size: var(--spacing-l); */
+
+	p{
+		text-align: left;
+	}
+ }
 
 
