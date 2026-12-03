@@ -77,7 +77,20 @@ img {
 	margin: var(--spacing-m);
 	padding: var(--spacing-m);
 	text-align: center;
- }
+
+
+	/* Only for browsers that understand it (Chrome, Safari). */
+	@supports (animation-range: cover) {
+		/* Only when they don’t mind! */
+		@media (prefers-reduced-motion: no-preference) {
+
+			animation-name: scale-fade-in;
+			animation-timeline: view();
+			animation-duration: 5s;
+			animation-timing-function: ease-in-out;
+		}
+ 	}
+}
 
 
 #section1{
@@ -143,4 +156,7 @@ img {
 		/* hides gif but keeps space: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/visibility */
 	}
 }
+
+
+
 
