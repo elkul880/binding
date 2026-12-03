@@ -24,7 +24,9 @@ hgroup {
 }
 
 .hero-caption {
-    margin-block-start: 3rem;
+	margin-block-start: 3rem;
+    margin-inline: auto;
+    text-align: center;
 }
 
 .quote2 {
@@ -148,7 +150,9 @@ img {
 }
 
 #tape {
-	margin-block-start: -100rem;
+	display: block;
+    margin-inline: auto;
+    margin-block-start: -4rem;
 }
 
 @media (width > 700px){
