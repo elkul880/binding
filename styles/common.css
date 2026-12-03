@@ -173,9 +173,15 @@ footer {
 
 .tape-article {
 	max-block-size: clamp(var(--spacing-m), 20vw, var(--spacing));
+	display: block;
+    margin-inline: auto;
+	transform: rotate(-5deg);
+	margin-block-start: var(--spacing);
+	margin-block-end: var(--spacing);
+}
+
+.tape-article:nth-child(even of .tape-article) {
+    transform: rotate(5deg);
 }
 
 
-@media (width > 700px){
-
-}
