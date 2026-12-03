@@ -123,6 +123,8 @@ p {
 	text-wrap: pretty;
 	padding: var(--spacing-s);
 	margin-block-end: var(--spacing-m);
+	max-inline-size: 70rem;
+	margin-inline: auto;
 }
 
 .quote1, .quote2 {
@@ -164,6 +166,9 @@ em {
 
 footer {
 	text-align: center;
+	p {
+		font-family: var(--cursivefont);
+	}
 }
 
 
