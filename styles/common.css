@@ -1,6 +1,7 @@
 :root {
 	--bodysize-s: 1.1rem;
 	--bodysize-m: calc(var(--bodysize-s)*1.4);
+	--bodysize-xs: calc(var(--bodysize-s)*0.4);;
 	--titlesize-s: 1.7rem;
 	--titlesize-m: calc(var(--titlesize-s)*2);
 	--titlesize-l: calc(var(--titlesize-s)*3.5);
@@ -18,7 +19,7 @@
     --offwhite: #fafaf7;
     --white: #eeefe8;
 	--highlight: #ffef5b;
-	--rule: #dfe4f3;
+	--rule: #ced7f5;
 
 	--titlefont1: "Permanent Marker";
 	--titlefont2: "Lacquer";
@@ -93,7 +94,7 @@ h3 {
 	font-size: var(--titlesize-s);
 	font-family: var(--mainfont);
 	text-transform: uppercase;
-	line-height: 1.5rem;
+	line-height: var(--bodysize-m);
 }
 
 h4{
@@ -103,13 +104,13 @@ h4{
 h4, h5 {
 	font-family: var(--cursivefont);
 	color: var(--blue);
-	font-size: 1rem;
+	font-size: var(--bodysize-s);
 }
 
 h5 {
     border: 2px solid var(--blue);
 	border-radius: var(--outline);
-    padding: 0.5rem 1rem;
+    padding: 0.5rem var(--spacing-s);
     display: inline-block;
 	margin-block-end: var(--spacing-m);
 	margin-block-start: var(--spacing-m);
