@@ -7,12 +7,33 @@ hgroup {
 	text-transform: uppercase;
 	background: var(--blue);
 
-	p {
-		background: transparent;
-		margin: 0;
-		font-size: calc(var(--bodysize-s)/1.5);
+	h1 {
+		font-size: clamp(var(--titlesize-s), 20vw, var(--titlesize-xl));
+		line-height: 0.9;
+		color: var(--highlight);
 	}
 
+	p {
+			background: transparent;
+			margin: 0;
+			font-size: calc(var(--bodysize-s)/1.5);
+		}
+}
+
+h2 {
+	font-size: var(--titlesize-m);
+	padding-block-end: var(--spacing-s);
+	max-inline-size: none;
+}
+
+h5 {
+    border: 1.5px solid var(--blue);
+	margin-block-end: var(--spacing-s);
+	font-size: 0.7rem;
+}
+
+img {
+	inline-size: clamp(250px, 700px - 40vw, 450px);
 }
 
 .hero-top {
@@ -24,34 +45,8 @@ hgroup {
 }
 
 .hero-caption {
-	/* margin-block-start: 3rem; */
     margin-inline: auto;
     text-align: center;
-}
-
-.quote2 {
-	margin-block-start: var(--spacing);
-}
-
-
-
-/* p {
-	background: linear-gradient(transparent 95%, #dfe4f3 95%);
-  	background-size: 100% 1.5rem;
-  	line-height: 2rem;
-	z-index: 0;
-} */
-
-
-h5 {
-    border: 1.5px solid var(--blue);
-	margin-block-end: var(--spacing-s);
-	font-size: 0.7rem;
-}
-
-
-#gif {
-	padding-block-start: var(--spacing);
 }
 
 
@@ -65,7 +60,16 @@ h5 {
 	font-size: clamp(var(--titlesize-m), 5vw, var(--titlesize-xl));
 }
 
+.quote2 {
+	margin-block-start: var(--spacing);
+}
 
+#gif {
+	padding-block-start: var(--spacing);
+}
+
+
+/* note blocks: */
 
 #section1, #section2, #section3 {
 	background-color: var(--offwhite);
@@ -75,9 +79,7 @@ h5 {
 	margin: var(--spacing-m);
 	padding: var(--spacing-m);
 	text-align: center;
-	/* max-inline-size: var(--spacing-l); */
  }
-
 
 
 #section1{
@@ -86,6 +88,7 @@ h5 {
 
 	h2 {
 		font-family: var(--titlefont1);
+		/* to change font for each card individually */
 	}
 }
 
@@ -126,27 +129,13 @@ h5 {
 	background-color: var(--highlight);
 }
 
+/* --  */
 
-h2 {
-	font-size: var(--titlesize-m);
-	padding-block-end: var(--spacing-s);
-	max-inline-size: none;
-}
-
-#landingtitle {
-	font-size: clamp(var(--titlesize-s), 20vw, var(--titlesize-xl));
-	line-height: 0.9;
-	color: var(--highlight);
-}
 
 .handwritten {
 	font-size: var(--titlesize-s);
 	padding-block-start: var(--spacing);
 	margin: 0rem;
-}
-
-img {
-	inline-size: clamp(250px, 700px - 40vw, 450px);
 }
 
 #tape {
@@ -155,10 +144,3 @@ img {
     margin-block-start: -4rem;
 }
 
-@media (width > 700px){
-
-	p {
-		padding-inline-start: calc(var(--spacing-s)*6);
-		padding-inline-end: calc(var(--spacing-s)*6);
-	}
-}
