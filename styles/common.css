@@ -41,6 +41,7 @@ main {
 
 header {
     text-align: center;
+	overflow: clip;
     /* padding: var(--spacing-m); */
 }
 
@@ -63,6 +64,11 @@ nav a, .article {
 	border: 1.5px solid var(--blue);
 	border-radius: var(--sketch);
 }
+
+nav a:hover {
+	background-color: var(--highlight);
+}
+
 
 h2 {
 	font-size: var(--titlesize-l);
@@ -132,6 +138,7 @@ p {
     color: var(--blue);
 	font-size: var(--bodysize-m);
 	text-decoration: underline;
+	text-decoration-color: var(--rule);
 }
 
 .selected {
@@ -152,6 +159,6 @@ em {
 @media (width > 700px){
 	h2 {
 		font-size: var(--titlesize-xl);
-		
+
 	}
 }
