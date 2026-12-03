@@ -39,11 +39,18 @@ body {
 	font-size: var(--bodysize-s);
 	background-color: var(--offwhite);
 	font-family: var(--mainfont);
+
+	a:focus-visible {
+		outline-color: black;
+		outline-offset: 0.25em;
+		outline-style: solid;
+		border-radius: var(--sketch);
+	}
 }
 
-main {
+/* main {
 	padding: var(--spacing-s);
-}
+} */
 
 header {
     text-align: center;
@@ -124,7 +131,7 @@ p {
 	background-color: var(--offwhite);
 	text-wrap: pretty;
 	padding: var(--spacing-s);
-	margin-block-end: var(--spacing-m);
+	margin-block-end: var(--spacing-s);
 	max-inline-size: 70rem;
 	margin-inline: auto;
 
@@ -208,6 +215,8 @@ footer {
 	font-size: var(--bodysize-m);
 	text-decoration: underline;
 	text-decoration-color: var(--rule);
+	margin-block-start: var(--spacing);
+	margin-block-end: var(--spacing);
 }
 
 /* hover state */
