@@ -24,7 +24,7 @@ hgroup {
 }
 
 .hero-caption {
-	margin-block-start: 3rem;
+	/* margin-block-start: 3rem; */
     margin-inline: auto;
     text-align: center;
 }
@@ -134,7 +134,7 @@ h2 {
 }
 
 #landingtitle {
-	font-size: clamp(var(--titlesize-s), 18vw, var(--titlesize-xl));
+	font-size: clamp(var(--titlesize-s), 20vw, var(--titlesize-xl));
 	line-height: 0.9;
 	color: var(--highlight);
 }
