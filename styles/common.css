@@ -39,6 +39,7 @@ body {
 	font-size: var(--bodysize-s);
 	background-color: var(--offwhite);
 	font-family: var(--mainfont);
+	text-wrap: balance;
 
 	a:focus-visible {
 		outline-color: black;
@@ -129,7 +130,6 @@ p {
 	font-family: var(--mainfont);
 	font-size: var(--bodysize-s);
 	background-color: var(--offwhite);
-	text-wrap: pretty;
 	padding: var(--spacing-s);
 	margin-block-end: var(--spacing-s);
 	max-inline-size: 70rem;
