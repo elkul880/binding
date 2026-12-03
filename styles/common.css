@@ -134,7 +134,7 @@ p {
 .quote1 {
     margin-block-start: var(--spacing);
 	margin-block-end: var(--spacing);
-	margin-inline-start: var(--spacing);
+	/* margin-inline-start: var(--spacing); */
 }
 
 .quote2 {
@@ -156,6 +156,7 @@ p {
 
 mark {
 	background-color: var(--highlight);
+	border-radius: var(--outline);
 }
 
 em {
@@ -169,6 +170,10 @@ footer {
 	p {
 		font-family: var(--cursivefont);
 	}
+}
+
+.tape-article {
+	max-block-size: clamp(var(--spacing-m), 20vw, var(--spacing));
 }
 
 
