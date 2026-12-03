@@ -27,6 +27,10 @@ hgroup {
     margin-block-start: 3rem;
 }
 
+.quote2 {
+	margin-block-start: var(--spacing);
+}
+
 
 
 /* p {
@@ -50,24 +54,18 @@ h5 {
 
 
 .title2 {
-	color: black;
 	font-size: var(--titlesize-m);
 	transform: rotate(-7deg);
 	margin-block-start: -9rem;
 	text-align: center;
-	padding-block-start: none;
 	font-family: var(--cursivefont);
 	padding-block-start: var(--spacing);
+	font-size: clamp(var(--titlesize-m), 5vw, var(--titlesize-xl));
 }
 
 
-/* img {
-	inline-size: 90%;
-	padding: clamp(var(--spacing-s), 20vw - 13vw, var(--spacing-xl));
-} */
 
-
-#section1, #section2, #section3 {
+#section1, #section2, #section3, #colophon {
 	background-color: var(--offwhite);
 	border: 10px solid white;
 	border-block-end: 30px solid white;
@@ -77,6 +75,14 @@ h5 {
 	text-align: center;
 	/* max-inline-size: var(--spacing-l); */
  }
+
+ #colophon {
+	p{
+		text-align: left;
+	}
+ }
+
+
 
 #section1{
 	font-family: var(--titlefont1);
@@ -90,6 +96,7 @@ h5 {
 #section1:hover {
 	transform: rotate(5deg);
 	z-index: 100;
+	background-color: var(--highlight);
 }
 
 #section2 {
@@ -104,6 +111,7 @@ h5 {
 #section2:hover {
 	transform: rotate(-5deg);
 	z-index: 100;
+	background-color: var(--highlight);
 }
 
 #section3 {
@@ -112,22 +120,25 @@ h5 {
 
 	h2 {
 		font-family: var(--titlefont3);
+		font-size: var(--titlesize-l);
 	}
 }
 
 #section3:hover {
 	transform: rotate(5deg);
 	z-index: 100;
+	background-color: var(--highlight);
 }
 
 
 h2 {
 	font-size: var(--titlesize-m);
 	padding-block-end: var(--spacing-s);
+	max-inline-size: none;
 }
 
 #landingtitle {
-	font-size: clamp(var(--titlesize-s), 19vw, var(--titlesize-xl));
+	font-size: clamp(var(--titlesize-s), 18vw, var(--titlesize-xl));
 	line-height: 0.9;
 }
 
@@ -139,6 +150,10 @@ h2 {
 
 img {
 	inline-size: clamp(250px, 700px - 40vw, 450px);
+}
+
+#tape {
+	margin-block-start: -100rem;
 }
 
 @media (width > 700px){

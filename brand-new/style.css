@@ -3,4 +3,5 @@
 h2 {
 	font-family: var(--titlefont2);
 	text-transform: uppercase;
+	line-height: 7rem;
 }

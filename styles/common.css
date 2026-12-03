@@ -27,7 +27,11 @@
 	--cursivefont: "Rock Salt";
 
 	--sketch: 255px 15px 225px 15px / 15px 225px 15px 255px;
+	--outline: 35px 65px 40px 60px / 65px 35px 60px 40px;
+	--outline2: 60px 40px 65px 35px / 40px 60px 35px 65px;
+
 }
+
 
 body {
 	font-size: var(--bodysize-s);
@@ -71,13 +75,15 @@ nav a:hover {
 
 
 h2 {
-	font-size: var(--titlesize-l);
+	/* font-size: var(--titlesize-l); */
 	font-family:var(--titlefont1);
 	display: flex;
 	justify-content: center;
-	text-align: center;
 	line-height: var(--height);
 	padding-block-end: var(--spacing);
+	font-size: clamp(var(--titlesize-m), 24vw, var(--titlesize-xl));
+	max-inline-size: 100px;
+	margin-inline: auto;
 }
 
 h3 {
@@ -101,10 +107,11 @@ h4, h5 {
 
 h5 {
     border: 2px solid var(--blue);
+	border-radius: var(--outline);
     padding: 0.5rem 1rem;
     display: inline-block;
-	border-radius: 100px;
 	margin-block-end: var(--spacing-m);
+	margin-block-start: var(--spacing-m);
 }
 
 p {
@@ -114,7 +121,7 @@ p {
 	font-size: var(--bodysize-s);
 	background-color: var(--offwhite);
 	text-wrap: pretty;
-	/* padding: var(--spacing-s); */
+	padding: var(--spacing-s);
 	margin-block-end: var(--spacing-m);
 }
 
@@ -152,13 +159,14 @@ mark {
 em {
 	padding: 0.2rem 0.9rem;
 	border: 1.5px solid var(--blue);
-	border-radius: var(--sketch);
+	border-radius: var(--outline);
+}
+
+footer {
+	text-align: center;
 }
 
 
 @media (width > 700px){
-	h2 {
-		font-size: var(--titlesize-xl);
 
-	}
 }
